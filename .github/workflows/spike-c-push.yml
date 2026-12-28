@@ -1,0 +1,11 @@
+name: Spike C push observer
+on:
+  push:
+    branches: ["spike/**"]
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "spike-c-push-ok"
